@@ -7,6 +7,13 @@
   <meta name="description" content="Selected publications by Estrid He on trustworthy AI, large language models, domain AI, recommendation, and data mining.">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/png" href="assets/profile_doodle.png">
+  <style>
+    .publication-topic { margin-top: 1.75rem; }
+    .publication-topic > h3 { margin: 0; font: 600 1.2rem var(--serif); }
+    .pub-item h4 { margin: 0 0 0.3rem; font-size: 1.02rem; line-height: 1.45; }
+    .paper-summary { margin: 0.5rem 0 0; font-size: 0.93rem; }
+    #graph-guided-selective-unlearning:not(:target) { display: none; }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -34,129 +41,97 @@
       <div class="page-header publications-header">
         <div class="page-title">
           <h1>Selected Publications</h1>
-          <p class="lead publication-intro">For the complete and most up-to-date list, visit my Google Scholar profile.</p>
+          <p class="lead publication-intro">Research on trustworthy language models and AI for health, scientific information extraction, and recommendation.</p>
         </div>
-        <a class="button secondary" href="https://scholar.google.com/citations?user=Lwso-psAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">View Google Scholar</a>
+        <a class="button secondary" href="https://scholar.google.com/citations?user=Lwso-psAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Full list on Google Scholar</a>
       </div>
 
-      <section class="year-block" data-year-group>
-        <h2>2026</h2>
-        <div class="stack">
-          <article class="pub-item" id="graph-guided-selective-unlearning">
-            <span class="tag">EMNLP Industry Track</span>
-            <h3>Graph-Guided Selective Unlearning for Language Models: Controlling Support Routes Beyond Forget Seeds</h3>
-            <p class="pub-meta">Waqas Khan, Tabinda Sarwar, Jingyue Cong, Xun Yi, and <strong>Estrid He</strong></p>
-            <p class="pub-venue">In <em>Conference on Empirical Methods in Natural Language Processing (EMNLP), Industry Track</em>, 2026</p>
-          </article>
-          <article class="pub-item" id="graphprofiler">
-            <span class="tag">EMNLP</span>
-            <h3>GraphProfiler: Source-Linked Sensitive Attribute Inference via Personal Knowledge Graphs</h3>
-            <p class="pub-meta">Ahmed Sohair Khan, <strong>Estrid He</strong>, Chenglong Ma, Monica Wachowicz, and Elham Naghizade</p>
-            <p class="pub-venue">In <em>Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference</em>, 2026</p>
-          </article>
-          <article class="pub-item" id="twin-worlds">
-            <span class="tag">EMNLP</span>
-            <h3>Twin Worlds: Equivariance-Based Abstention for Evidence-Grounded Reasoning</h3>
-            <p class="pub-meta">Vy Nguyen, Ziqi Xu, Jeffrey Chan, <strong>Estrid He</strong>, Feng Xia, Renqiang Luo, Erik Cambria, and Xiuzhen Zhang</p>
-            <p class="pub-venue">In <em>Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference</em>, 2026</p>
-          </article>
-          <article class="pub-item">
-            <span class="tag">SIGIR</span>
-            <h3>One Pass, Any Order: Position-Invariant Listwise Reranking for LLM-Based Recommendation</h3>
-            <p class="pub-meta">Ethan Bito, Yongli Ren, and <strong>Estrid He</strong></p>
-            <p class="pub-venue">In <em>49th International ACM SIGIR Conference on Research and Development in Information Retrieval</em>, 2026</p>
-          </article>
-          <article class="pub-item">
-            <span class="tag">RecSys</span>
-            <h3>Position Bias Undermines Preference Consistency in Listwise LLM-Based Reranking</h3>
-            <p class="pub-meta">Ethan Bito, Yongli Ren, and <strong>Estrid He</strong></p>
-            <p class="pub-venue">In <em>ACM Conference on Recommender Systems</em>, 2026</p>
-          </article>
-          <article class="pub-item">
-            <span class="tag">INTERSPEECH</span>
-            <h3>I Am No One: Style-Aware Paraphrasing for Text Anonymization</h3>
-            <p class="pub-meta">Ahmed Sohair Khan, <strong>Estrid He</strong>, Monica Wachowicz, and Elham Naghizade</p>
-            <p class="pub-venue">In <em>INTERSPEECH</em>, 2026</p>
-          </article>
-          <article class="pub-item">
-            <span class="tag">SIGSPATIAL</span>
-            <h3>Do We Still Need Gazetteers in the Era of LLMs? Chaining Retrieval with a Spatial Neuro-Symbolic Index</h3>
-            <p class="pub-meta">Alexis Horde Vo, <strong>Estrid He</strong>, and Matt Duckham</p>
-            <p class="pub-venue">In <em>ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems</em>, 2026</p>
-          </article>
-          <article class="pub-item">
-            <span class="tag">IEEE Intelligent Systems</span>
-            <h3>Learning on Multimodal Graphs</h3>
-            <p class="pub-meta">Ciyuan Peng, <strong>Estrid He</strong>, and Feng Xia</p>
-            <p class="pub-venue"><em>IEEE Intelligent Systems</em>, 2026</p>
-            <div class="inline-actions"><a href="assets/papers/learning-on-multimodal-graphs.pdf" target="_blank" rel="noopener noreferrer">PDF</a></div>
-          </article>
-          <article class="pub-item">
-            <span class="tag">Journal of Cheminformatics</span>
-            <h3>AdaptMol: Domain Adaptation for Molecular Image Recognition with Limited Supervision</h3>
-            <p class="pub-meta">Feng Hu, <strong>Estrid He</strong>, and Karin Verspoor</p>
-            <p class="pub-venue"><em>Journal of Cheminformatics</em>, 2026</p>
-          </article>
-          <article class="pub-item">
-            <span class="tag">AAAI</span>
-            <h3>Hallucinate Less by Thinking More: Aspect-Based Causal Abstention for Large Language Models</h3>
-            <p class="pub-meta">Vy Nguyen, Ziqi Xu, Jeffrey Chan, <strong>Estrid He</strong>, Feng Xia, and Xiuzhen Zhang</p>
-            <p class="pub-venue">In <em>40th Annual AAAI Conference on Artificial Intelligence</em>, 2026</p>
-          </article>
-          <article class="pub-item">
-            <span class="tag">International Journal of Geographical Information Science</span>
-            <h3>Balancing Factoid Retrieval and Candidate Recommendation to Identify Toponym Origins in Gazetteers</h3>
-            <p class="pub-meta">Alexis Horde-Vo, Matt Duckham, <strong>Estrid He</strong>, Nayomi Geethanjali Ranamuka, and Rafe Benli</p>
-            <p class="pub-venue"><em>International Journal of Geographical Information Science</em>, 2026</p>
-          </article>
-        </div>
+      <section class="year-block">
+        <h2>Trustworthy AI and Language Models</h2>
+        <article class="pub-item">
+          <h3>Memorization vs. Generalization: Quantifying Data Leakage in NLP Performance Evaluation</h3>
+          <p class="pub-meta">Aparna Elangovan, <strong>Estrid He</strong>, and Karin Verspoor</p>
+          <p class="pub-venue">In <em>Conference of the European Chapter of the Association for Computational Linguistics</em>, 2021</p>
+          <p class="paper-summary">Examines how overlap between training and test data can inflate estimates of NLP model performance.</p>
+        </article>
+
+        <article class="pub-item">
+          <h3>What Should Remain After Forgetting? Rethinking LLM Unlearning as Predictive Posterior Correction</h3>
+          <p class="pub-meta">Jingyue Cong, Andy Song, Alexis Horde-Vo, Kai Wei, Li Shen, Yameng Peng, Feng Liu, and <strong>Estrid He</strong></p>
+          <p class="pub-venue"><em>NeurIPS</em>, 2026</p>
+          <p class="paper-summary">Studies what a language model should still predict after selected training information is removed.</p>
+        </article>
+
+        <article class="pub-item" id="twin-worlds">
+          <h3>Twin Worlds: Equivariance-Based Abstention for Evidence-Grounded Reasoning</h3>
+          <p class="pub-meta">Vy Nguyen, Ziqi Xu, Jeffrey Chan, <strong>Estrid He</strong>, Feng Xia, Renqiang Luo, Erik Cambria, and Xiuzhen Zhang</p>
+          <p class="pub-venue">In <em>Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference</em>, 2026</p>
+          <p class="paper-summary">Studies when a model should abstain from answering as the evidence available to it changes.</p>
+        </article>
+
+        <article class="pub-item" id="graphprofiler">
+          <h3>GraphProfiler: Source-Linked Sensitive Attribute Inference via Personal Knowledge Graphs</h3>
+          <p class="pub-meta">Ahmed Sohair Khan, <strong>Estrid He</strong>, Chenglong Ma, Monica Wachowicz, and Elham Naghizade</p>
+          <p class="pub-venue">In <em>Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference</em>, 2026</p>
+          <p class="paper-summary">Traces sensitive attributes inferred from a personal knowledge graph back to their sources.</p>
+        </article>
       </section>
 
-      <section class="year-block" data-year-group>
-        <h2>2025</h2>
-        <div class="stack">
+      <section class="year-block">
+        <h2>Domain-Specific AI</h2>
+        <section class="publication-topic">
+          <h3>AI for Health</h3>
           <article class="pub-item">
-            <span class="tag">Multimedia Systems · Q1</span>
-            <h3>ConASD: Contrastive Few Shot Learning for Detecting Autism Spectrum Disorder via Eye Tracking Scanpath</h3>
-            <p class="pub-meta">Sharifah Mousli, Sona Taheri, and <strong>Estrid He</strong></p>
-            <p class="pub-venue"><em>Multimedia Systems</em>, 2025</p>
-            <div class="inline-actions"><a href="assets/papers/conasd.pdf" target="_blank" rel="noopener noreferrer">PDF</a></div>
+            <h4>Improving Confidence Calibration in Pretrained Language Models for Systematic Review Screening: A Retrospective Evaluation Study</h4>
+            <p class="pub-venue">Accepted for publication in <em>JMIR AI</em></p>
+            <p class="paper-summary">Examines how closely model confidence matches the reliability of screening decisions.</p>
           </article>
+
           <article class="pub-item">
-            <span class="tag">Preprint</span>
-            <h3>Evaluating Position Bias in Large Language Model Recommendations</h3>
-            <p class="pub-meta">Ethan Bito, Yongli Ren, and <strong>Estrid He</strong></p>
-            <p class="pub-venue"><em>arXiv preprint</em>, 2025</p>
-          </article>
-          <article class="pub-item">
-            <span class="tag">Research Synthesis Methods</span>
-            <h3>A Comprehensive Systematic Review Dataset Is a Rich Resource for Training and Evaluation of AI Systems for Title and Abstract Screening</h3>
+            <h4>A Comprehensive Systematic Review Dataset Is a Rich Resource for Training and Evaluation of AI Systems for Title and Abstract Screening</h4>
             <p class="pub-meta">Gary C. K. Chan, <strong>Estrid He</strong>, Janni Leung, and Karin Verspoor</p>
             <p class="pub-venue"><em>Research Synthesis Methods</em>, 2025</p>
+            <p class="paper-summary">Provides screening decisions from systematic reviews to train and evaluate tools that select studies by title and abstract.</p>
           </article>
-        </div>
+
+          <article class="pub-item">
+            <h4>Explainable AI in Neurodegenerative Disease Classification: A Systematic Evaluation</h4>
+            <p class="pub-venue">Accepted for publication in <em>Human Brain Mapping</em></p>
+            <p class="paper-summary">Evaluates methods for explaining how AI models classify neurodegenerative diseases.</p>
+          </article>
+        </section>
+
+        <section class="publication-topic">
+          <h3>Scientific Information Extraction and Recommendation</h3>
+          <article class="pub-item">
+            <h4>ChEMU 2020: Natural language processing methods are effective for information extraction from chemical patents</h4>
+            <p class="pub-meta"><strong>Estrid He</strong>, Dat Quoc Nguyen, Saber A. Akhondi, Christian Druckenbrodt, Camilo Thorne, Ralph Hoessel, Zubair Afzal, Zenan Zhai, Biaoyan Fang, Hiyori Yoshikawa, et al.</p>
+            <p class="pub-venue"><em>Frontiers in Research Metrics and Analytics</em>, 2021</p>
+            <p class="paper-summary">Introduces a shared task for identifying chemical entities and extracting reaction steps from patents.</p>
+          </article>
+
+          <article class="pub-item">
+            <h4>A Joint Context-Aware Embedding for Trip Recommendations</h4>
+            <p class="pub-meta"><strong>Estrid He</strong>, Jianzhong Qi, and Kotagiri Ramamohanarao</p>
+            <p class="pub-venue">In <em>35th IEEE International Conference on Data Engineering</em>, 2019</p>
+            <p class="paper-summary">Models the context of places visited together to recommend trips.</p>
+          </article>
+
+          <article class="pub-item">
+            <h4>One Pass, Any Order: Position-Invariant Listwise Reranking for LLM-Based Recommendation</h4>
+            <p class="pub-meta">Ethan Bito, Yongli Ren, and <strong>Estrid He</strong></p>
+            <p class="pub-venue">In <em>49th International ACM SIGIR Conference on Research and Development in Information Retrieval</em>, 2026</p>
+            <p class="paper-summary">Addresses how the order in which candidates are presented can affect a language model’s recommendations.</p>
+          </article>
+        </section>
       </section>
 
-      <section class="year-block"><h2>2024</h2><div class="stack">
-        <article class="pub-item"><span class="tag">NAACL</span><h3>Principles from Clinical Research for NLP Model Generalization</h3><p class="pub-meta">Aparna Elangovan, <strong>Estrid He</strong>, Yuan Li, and Karin Verspoor</p><p class="pub-venue">In <em>Conference of the North American Chapter of the Association for Computational Linguistics</em>, 2024</p></article>
-        <article class="pub-item"><span class="tag">IEEE TCE</span><h3>mBGT: Encoding Brain Signals with Multimodal Brain Graph Transformer</h3><p class="pub-meta">Ciyuan Peng, Tianqi Guo, Chengyao Xie, Xiaomei Bai, Jingjing Zhou, Xiaohui Zhao, <strong>Estrid He</strong>, and Feng Xia</p><p class="pub-venue"><em>IEEE Transactions on Consumer Electronics</em>, 2024</p></article>
-        <article class="pub-item"><span class="tag">KDD</span><h3>FuGNN: Harmonizing Fairness and Utility in Graph Neural Networks</h3><p class="pub-meta">Renqiang Luo, Huafei Huang, Shuo Yu, Zhuoyang Han, <strong>Estrid He</strong>, Xiuzhen Zhang, and Feng Xia</p><p class="pub-venue">In <em>30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining</em>, 2024</p></article>
-      </div></section>
-
-      <section class="year-block"><h2>2023</h2><div class="stack">
-        <article class="pub-item"><span class="tag">IEEE TKDE</span><h3>Focused Contrastive Loss for Classification with Pre-trained Language Models</h3><p class="pub-meta"><strong>Estrid He</strong>, Yuan Li, Zenan Zhai, Biaoyan Fang, Camilo Thorne, Christian Druckenbrodt, Saber Akhondi, and Karin Verspoor</p><p class="pub-venue"><em>IEEE Transactions on Knowledge and Data Engineering</em>, 2023</p></article>
-        <article class="pub-item"><span class="tag">EMNLP</span><h3>Effects of Human Adversarial and Affable Samples on BERT Generalization</h3><p class="pub-meta">Aparna Elangovan, <strong>Estrid He</strong>, Yuan Li, and Karin Verspoor</p><p class="pub-venue">In <em>Conference on Empirical Methods in Natural Language Processing</em>, 2023</p></article>
-        <article class="pub-item"><span class="tag">JLT</span><h3>Evolution of Short-Range Optical Wireless Communications</h3><p class="pub-meta">Ke Wang, Tingting Song, Yitong Wang, Chengwei Fang, <strong>Estrid He</strong>, Ampalavanapillai Nirmalathas, Christina Lim, Elaine Wong, and Sithamparanathan Kandeepan</p><p class="pub-venue"><em>Journal of Lightwave Technology</em>, 2023</p></article>
-      </div></section>
-
-      <section class="year-block"><h2>Earlier Representative Work</h2><div class="stack">
-        <article class="pub-item"><h3>ChEMU 2020: Natural language processing methods are effective for information extraction from chemical patents</h3><p class="pub-meta"><strong>Estrid He</strong>, Dat Quoc Nguyen, Saber A. Akhondi, Christian Druckenbrodt, Camilo Thorne, Ralph Hoessel, Zubair Afzal, Zenan Zhai, Biaoyan Fang, Hiyori Yoshikawa, et al.</p><p class="pub-venue"><em>Frontiers in Research Metrics and Analytics</em>, 2021</p></article>
-        <article class="pub-item"><h3>ChEMU 2021: reaction reference resolution and anaphora resolution in chemical patents</h3><p class="pub-meta"><strong>Estrid He</strong>, Biaoyan Fang, Hiyori Yoshikawa, Yuan Li, Saber A. Akhondi, Christian Druckenbrodt, Camilo Thorne, Zubair Afzal, Zenan Zhai, Lawrence Cavedon, et al.</p><p class="pub-venue">In <em>European Conference on Information Retrieval</em>, 2021</p></article>
-        <article class="pub-item"><h3>Memorization vs. Generalization: Quantifying Data Leakage in NLP Performance Evaluation</h3><p class="pub-meta">Aparna Elangovan, <strong>Estrid He</strong>, and Karin Verspoor</p><p class="pub-venue">In <em>Conference of the European Chapter of the Association for Computational Linguistics</em>, 2021</p></article>
-        <article class="pub-item"><h3>ChEMU-ref: A corpus for modeling anaphora resolution in the chemical domain</h3><p class="pub-meta">Biaoyan Fang, Christian Druckenbrodt, Saber A. Akhondi, <strong>Estrid He</strong>, Timothy Baldwin, and Karin Verspoor</p><p class="pub-venue">In <em>16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume</em>, 2021</p></article>
-        <article class="pub-item"><h3>A Joint Context-Aware Embedding for Trip Recommendations</h3><p class="pub-meta"><strong>Estrid He</strong>, Jianzhong Qi, and Kotagiri Ramamohanarao</p><p class="pub-venue">In <em>35th IEEE International Conference on Data Engineering</em>, 2019</p></article>
-        <article class="pub-item"><h3>Continuous Spatial Query Processing: A Survey of Safe Region Based Techniques</h3><p class="pub-meta">Jianzhong Qi, Rui Zhang, Christian S. Jensen, Kotagiri Ramamohanarao, and <strong>Estrid He</strong></p><p class="pub-venue"><em>ACM Computing Surveys</em>, 2018</p></article>
-      </div></section>
+      <!-- Preserve the paper linked directly from the homepage news archive. -->
+      <article class="pub-item" id="graph-guided-selective-unlearning">
+        <h3>Graph-Guided Selective Unlearning for Language Models: Controlling Support Routes Beyond Forget Seeds</h3>
+        <p class="pub-meta">Waqas Khan, Tabinda Sarwar, Jingyue Cong, Xun Yi, and <strong>Estrid He</strong></p>
+        <p class="pub-venue">In <em>Conference on Empirical Methods in Natural Language Processing (EMNLP), Industry Track</em>, 2026</p>
+      </article>
     </div>
   </main>
 

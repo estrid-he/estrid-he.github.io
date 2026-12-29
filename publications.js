@@ -1,5 +1,10 @@
 (function () {
   const records = {
+    "What Should Remain After Forgetting? Rethinking LLM Unlearning as Predictive Posterior Correction": {
+      type: "inproceedings", key: "cong2026forgetting", authors: "Cong, Jingyue and Song, Andy and Horde-Vo, Alexis and Wei, Kai and Shen, Li and Peng, Yameng and Liu, Feng and He, Estrid",
+      venueField: "booktitle", venue: "Advances in Neural Information Processing Systems", year: "2026",
+      pdf: "https://arxiv.org/pdf/2611.40439"
+    },
     "Balancing Factoid Retrieval and Candidate Recommendation to Identify Toponym Origins in Gazetteers": {
       type: "article", key: "hordevo2026balancing", authors: "Horde-Vo, Alexis and Duckham, Matt and He, Estrid and Ranamuka, Nayomi Geethanjali and Benli, Rafe",
       venueField: "journal", venue: "International Journal of Geographical Information Science", year: "2026",
@@ -159,7 +164,7 @@
   const articles = document.querySelectorAll('.pub-item');
 
   articles.forEach((article, index) => {
-    const heading = article.querySelector('h3');
+    const heading = article.querySelector('h3, h4');
     if (!heading) return;
 
     const title = heading.textContent.trim();
