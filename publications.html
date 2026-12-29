@@ -8,8 +8,22 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/png" href="assets/profile_doodle.png">
   <style>
-    .publication-topic { margin-top: 1.75rem; }
-    .publication-topic > h3 { margin: 0; font: 600 1.2rem var(--serif); }
+    .publication-topic {
+      margin: 1.5rem 0 0 clamp(0.35rem, 2vw, 1.5rem);
+      border-inline-start: 2px solid var(--line);
+    }
+    .publication-topic + .publication-topic { margin-top: 2.5rem; }
+    .publication-topic > h3 {
+      margin: 0;
+      padding: 0.6rem clamp(0.8rem, 2vw, 1.4rem);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font: 600 1.05rem/1.4 var(--sans);
+    }
+    .publication-topic > .pub-item {
+      margin-inline-start: clamp(0.8rem, 2vw, 1.4rem);
+    }
+    #domain-specific-ai { scroll-margin-top: 5.5rem; }
     .pub-item h4 { margin: 0 0 0.3rem; font-size: 1.02rem; line-height: 1.45; }
     .paper-summary { margin: 0.5rem 0 0; font-size: 0.93rem; }
     #graph-guided-selective-unlearning:not(:target) { display: none; }
@@ -78,7 +92,7 @@
       </section>
 
       <section class="year-block">
-        <h2>Domain-Specific AI</h2>
+        <h2 id="domain-specific-ai">Domain-Specific AI</h2>
         <section class="publication-topic">
           <h3>AI for Health</h3>
           <article class="pub-item">
