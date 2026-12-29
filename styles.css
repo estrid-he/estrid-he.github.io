@@ -555,6 +555,15 @@ h1, h2, h3, p { overflow-wrap: break-word; }
   font-size: 0.76rem;
 }
 
+.news-archive summary {
+  width: fit-content;
+  padding: 0.6rem 0;
+  color: var(--accent);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .news-actions {
   display: flex;
   flex-wrap: wrap;
